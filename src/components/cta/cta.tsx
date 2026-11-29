@@ -4,6 +4,7 @@ import { useState } from "react";
 import styles from "./cta.module.css";
 import { track } from "@/lib/analytics";
 import { saudacao, linkWhatsapp } from "@/lib/origem";
+import { CIDADES } from "@/lib/cidades";
 
 interface CtaProps {
   servicoPadrao?: string; 
@@ -74,13 +75,19 @@ export default function Cta( {servicoPadrao = ""}: CtaProps) {
             </div>
 
             <div className={styles.inputGroup}>
-              <input 
-                className={styles.inputForm} 
-                type="text" 
-                placeholder="Sua Cidade" 
-                required 
+              <select
+                className={styles.dropForm}
+                name="cidade"
+                value={formData.cidade}
+                required
                 onChange={(e) => setFormData({...formData, cidade: e.target.value})}
-              />
+              >
+                <option value="" disabled>Sua cidade</option>
+                {CIDADES.map((c) => (
+                  <option key={c} value={c}>{c}</option>
+                ))}
+                <option value="outra cidade">Outra cidade</option>
+              </select>
             </div>
 
             <div className={styles.inputGroup}>
@@ -96,6 +103,7 @@ export default function Cta( {servicoPadrao = ""}: CtaProps) {
                 <option value="Automação Residencial">Automação Residencial</option>
                 <option value="Portão Eletrônico">Portão Eletrônico</option>
                 <option value="Cerca Eletrônica">Cerca Eletrônica</option>
+                <option value="Manutenção de Cerca Elétrica">Manutenção de Cerca Elétrica</option>
                 <option value="Sensores e Alarmes">Sensores e Alarmes</option>
               </select>
             </div>

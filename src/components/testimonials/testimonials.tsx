@@ -15,7 +15,7 @@ const empresasParceiras = [
     alt: "Logo Kaza Sushi"
   },
   {
-    logo: "logos/logo-dtg.pdf",
+    logo: "logos/logo-dtg.jpg",
     url: "https://dtgconsultoriaimobiliaria.com.br",
     alt: "Logo DTG Imobiliaria"
   },

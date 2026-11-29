@@ -70,9 +70,10 @@ const schemaMarkup = {
   description:
     "Empresa especializada em segurança eletrônica em Canoas e região metropolitana. Instalação de câmeras de segurança, alarmes, cercas elétricas e automação de portões para residências, empresas e condomínios.",
   url: "https://www.jasegurancars.com.br",  
-  telephone: "+55-51-83490527",  
+  telephone: "+55-51-98349-0527",  
   address: {
     "@type": "PostalAddress",
+    streetAddress: "Av. Boqueirão, 3100 - Estância Velha",
     addressLocality: "Canoas",
     addressRegion: "RS",
     addressCountry: "BR",

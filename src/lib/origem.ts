@@ -57,3 +57,7 @@ export function ajustarLinkWhatsapp(href: string): string {
 export function linkWhatsapp(mensagem: string): string {
   return `https://wa.me/${NUMERO_WHATSAPP}?text=${encodeURIComponent(mensagem)}`;
 }
+
+// Telefone para o botão "Ligar" (formato internacional, com o 9)
+export const TELEFONE = "+5551983490527";
+export const TELEFONE_VISIVEL = "(51) 98349-0527";
