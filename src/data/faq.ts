@@ -35,7 +35,7 @@ export const faqCerca: FaqItem[] = [
   {
     pergunta: "Quanto custa uma cerca elétrica?",
     resposta:
-      "A partir de R$ 850,00 mais R$ 40,00 por metro linear. O valor final depende do tamanho do muro e da central escolhida. Parcelamos em até 3x sem juros.",
+      "A partir de R$ 850,00 mais R$ 40,00 por metro linear, com a instalação inclusa. O valor final depende do tamanho do muro e da central escolhida. O orçamento é gratuito e parcelamos em até 3x sem juros.",
   },
   {
     pergunta: "Quanto tempo leva a instalação?",
@@ -45,11 +45,16 @@ export const faqCerca: FaqItem[] = [
   {
     pergunta: "Dá para ligar e desligar a cerca à distância?",
     resposta:
-      "Sim. Trabalhamos com centrais Intelbras que ligam e desligam pelo controle remoto e com modelos com zona de alarme que podem ser comandados pelo celular, por aplicativo.",
+      "Sim. Trabalhamos com centrais Intelbras e PPA que ligam e desligam pelo controle remoto e com modelos com zona de alarme que podem ser comandados pelo celular, por aplicativo.",
   },
   {
     pergunta: "Vocês instalam em empresas e condomínios?",
     resposta: "Sim. Atendemos residências, empresas e condomínios.",
+  },
+  {
+    pergunta: "Vocês consertam cerca instalada por outra empresa?",
+    resposta:
+      "Sim. Fazemos manutenção e conserto em cercas elétricas de qualquer instalador, não só nas que a J.A instalou.",
   },
   {
     pergunta: "Em quanto tempo vocês atendem uma manutenção?",
@@ -67,7 +72,7 @@ export const faqCameras: FaqItem[] = [
   {
     pergunta: "Quanto custa um kit de câmeras?",
     resposta:
-      "Kit com 4 câmeras externas Full HD, DVR Intelbras com acesso pelo aplicativo e HD de 1 TB a partir de R$ 2.480,00. Parcelamos em até 3x sem juros.",
+      "Kit com 4 câmeras externas Full HD, DVR Intelbras com acesso pelo aplicativo e HD de 1 TB a partir de R$ 2.480,00, com a instalação inclusa. O orçamento é gratuito e parcelamos em até 3x sem juros.",
   },
   {
     pergunta: "Quantos dias fica gravado?",

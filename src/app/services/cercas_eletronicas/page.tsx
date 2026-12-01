@@ -5,6 +5,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 import Faq from "@/components/faq/faq";
 import ManutencaoCerca from "@/components/manutencao-cerca/manutencao-cerca";
+import CercaAnimada from "@/components/cerca-animada/cerca-animada";
 import HeroServico from "@/components/hero-servico/hero-servico";
 import Avaliacoes from "@/components/avaliacoes/avaliacoes";
 import { avaliacoesCerca } from "@/data/avaliacoes";
@@ -20,6 +21,27 @@ export const metadata: Metadata = {
     images: ["/illustrative/cercas-card.png"],
   },
 };
+
+const fotosTrabalhos = [
+  {
+    src: "/leo-instalando-cerca.jpg",
+    alt: "Técnico da J.A Segurança instalando cerca elétrica",
+    legenda: "Instalação feita pela equipe da J.A",
+    posicao: "center",
+  },
+  {
+    src: "/cerca-concertina.png",
+    alt: "Cerca elétrica com concertina instalada sobre muro",
+    legenda: "Cerca elétrica com concertina",
+    posicao: "center",
+  },
+  {
+    src: "/cerca-eletronica-1.jpeg",
+    alt: "Cerca elétrica instalada com placa de aviso de perigo",
+    legenda: "Cerca com placa de aviso",
+    posicao: "center 30%",
+  },
+];
 
 const passosInstalacao = [
   {
@@ -63,8 +85,8 @@ export default function CercasPage(){
         <HeroServico
           subtitulo="Proteja o muro antes que alguém tente pular. A cerca elétrica afasta o invasor e dispara a sirene se alguém tocar ou cortar o fio."
           mensagemWhatsapp="Gostaria de um orçamento de cerca elétrica."
-          preco="A partir de R$ 850 + R$ 40 o metro · até 3x sem juros"
-          destaques={["20 anos de experiência", "Mais de 200 instalações", "Centrais Intelbras", "Casas, empresas e condomínios"]}
+          preco="A partir de R$ 850 + R$ 40 o metro · instalação inclusa · até 3x sem juros"
+          destaques={["20 anos, +200 instalações", "Orçamento grátis", "Centrais Intelbras e PPA", "Casas, empresas e condomínios"]}
           rastreio="hero_cerca"
         />
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -75,7 +97,7 @@ export default function CercasPage(){
             </p>
 
             <p className="text-(--color-text-secondary) text-lg mb-6 leading-relaxed max-w-2xl">
-              Trabalhamos com instalação e manutenção de cercas elétricas em Canoas e região, utilizando materiais de alta resistência como aço galvalume e tecnologia confiável da <strong className="text-white">Intelbras</strong>. O sistema não apenas dificulta o acesso, mas também atua de forma preventiva, emitindo alertas imediatos em caso de tentativa de corte, toque ou violação.
+              Trabalhamos com instalação e manutenção de cercas elétricas em Canoas e região, utilizando materiais de alta resistência como aço galvalume e tecnologia confiável da <strong className="text-white">Intelbras</strong> e <strong className="text-white">PPA</strong>. O sistema não apenas dificulta o acesso, mas também atua de forma preventiva, emitindo alertas imediatos em caso de tentativa de corte, toque ou violação.
             </p>
 
             <p className="text-(--color-text-secondary) text-lg mb-6 leading-relaxed max-w-2xl">
@@ -87,7 +109,7 @@ export default function CercasPage(){
             </p>
             <ul className={`${styles.checks} flex flex-col items-center lg:items-start`}>
               <li className="flex gap-3 items-center">
-                <span className="text-(--color-secondary)">✔</span> Eletrificadores <strong className="text-white">Intelbras</strong> de alta potência
+                <span className="text-(--color-secondary)">✔</span> Centrais <strong className="text-white">Intelbras</strong> e <strong className="text-white">PPA</strong> de alta potência
               </li>
               <li className="flex gap-3 items-center">
                 <span className="text-(--color-secondary)">✔</span> Concertinas em aço galvalume (resistência à corrosão)
@@ -99,18 +121,8 @@ export default function CercasPage(){
           </div>
 
           
-          <div className="grid grid-cols-1 gap-4 h-auto lg:h-[550px] w-full">
-
-            <div className="relative lg:col-span-7 lg:row-span-2 h-[400px] lg:h-full rounded-3xl overflow-hidden border border-(--color-border-subtle)">
-              <Image 
-                src="/cercas-eletronicas.png" 
-                alt="Cerca Eletrônica & Concertina instalada" 
-                fill 
-                priority
-                sizes="(min-width: 1024px) 50vw, 100vw"
-                className="object-cover hover:scale-105 transition-transform duration-500"
-              />
-            </div>
+          <div className="w-full max-w-[600px] mx-auto aspect-[6/5]">
+            <CercaAnimada />
           </div>
 
         </div>
@@ -145,6 +157,40 @@ export default function CercasPage(){
               <div className="hidden md:block w-[45%]"></div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* TRABALHOS REAIS */}
+      <section className="px-6 py-24 bg-(--color-dark-bg)">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <span className="text-(--color-secondary) font-semibold uppercase tracking-widest text-sm">
+              Trabalhos da J.A
+            </span>
+            <h2 className="text-3xl md:text-5xl font-bold text-white font-poppins mt-2">
+              Cercas instaladas na região
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            {fotosTrabalhos.map((foto) => (
+              <figure
+                key={foto.src}
+                className="relative aspect-[4/5] rounded-3xl overflow-hidden border border-(--color-border-subtle)"
+              >
+                <Image
+                  src={foto.src}
+                  alt={foto.alt}
+                  fill
+                  sizes="(min-width: 640px) 33vw, 100vw"
+                  className="object-cover hover:scale-105 transition-transform duration-500"
+                  style={{ objectPosition: foto.posicao }}
+                />
+                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-5 pt-10 pb-4 text-sm font-semibold text-white">
+                  {foto.legenda}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </section>
 

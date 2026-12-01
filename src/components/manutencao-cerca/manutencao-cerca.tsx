@@ -1,8 +1,9 @@
 import { linkWhatsapp } from "@/lib/origem";
 
-// Selos da seção (confirmados pelo Léo em 27/11/2026)
+// Selos da seção (confirmados pelo Léo em 27/11 e 01/12/2026)
 const destaques = [
   "Atendimento em até 24h num raio de 8 km",
+  "Consertamos cerca de qualquer empresa",
   "Vistoria gratuita para cercas na garantia",
 ];
 
@@ -61,7 +62,7 @@ export default function ManutencaoCerca() {
           <p className="text-(--color-text-secondary) text-lg leading-relaxed max-w-3xl mx-auto">
             Cerca sem choque ou disparando à toa deixa o imóvel desprotegido e ainda incomoda
             a vizinhança. O técnico da J.A faz o diagnóstico e resolve o problema na sua casa
-            ou empresa, em Canoas e região.
+            ou empresa, em Canoas e região, mesmo que a cerca tenha sido instalada por outra empresa.
           </p>
 
           {destaques.length > 0 && (

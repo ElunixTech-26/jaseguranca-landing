@@ -23,8 +23,9 @@ export default function HeroServico({ subtitulo, mensagemWhatsapp, destaques, pr
       </p>
 
       {preco && (() => {
-        // "A partir de ... · até 3x sem juros" vira 2 linhas: valor em destaque, pagamento embaixo
-        const [valor, pagamento] = preco.split(" · ");
+        // "A partir de ... · instalação inclusa · até 3x sem juros" vira 2 linhas: valor em destaque, condições embaixo
+        const [valor, ...condicoes] = preco.split(" · ");
+        const pagamento = condicoes.join(" · ");
         return (
           <div className="mx-auto mb-6 max-w-md rounded-2xl border border-(--color-secondary)/40 bg-(--color-secondary)/10 px-5 py-3">
             <p className="text-white font-bold text-base md:text-lg leading-snug">
@@ -90,7 +91,7 @@ export default function HeroServico({ subtitulo, mensagemWhatsapp, destaques, pr
       ) : (
         <>
           {/* Selos minimalistas: grade 2x2 alinhada à esquerda, sem fundo */}
-          <ul className="mx-auto grid max-w-sm grid-cols-2 gap-x-5 gap-y-3 text-left md:max-w-none md:flex md:flex-wrap md:justify-center md:gap-x-8">
+          <ul className="mx-auto grid max-w-sm grid-cols-2 gap-x-5 gap-y-3 text-left md:max-w-none md:flex md:flex-wrap md:justify-center md:gap-x-6">
             {destaques.map((d) => (
               <li key={d} className="flex items-start gap-2 text-[13px] leading-snug text-white md:items-center md:text-sm">
                 <BsCheckCircleFill className="mt-0.5 shrink-0 text-(--color-secondary) md:mt-0" size={14} />

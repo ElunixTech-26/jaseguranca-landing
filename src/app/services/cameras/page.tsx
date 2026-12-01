@@ -64,8 +64,8 @@ export default function CamerasPage() {
         <HeroServico
           subtitulo="Acompanhe sua casa ou empresa em tempo real e tenha as imagens gravadas quando precisar. Instalação feita por técnico da região, sem mensalidade."
           mensagemWhatsapp="Gostaria de um orçamento de câmeras de segurança."
-          preco="Kit com 4 câmeras a partir de R$ 2.480 · até 3x sem juros"
-          destaques={["20 anos de experiência", "Mais de 200 instalações", "Equipamentos Intelbras", "Sem mensalidade"]}
+          preco="Kit com 4 câmeras a partir de R$ 2.480 · instalação inclusa · até 3x sem juros"
+          destaques={["20 anos, +200 instalações", "Orçamento grátis", "Equipamentos Intelbras", "Sem mensalidade"]}
           rastreio="hero_cameras"
         />
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
