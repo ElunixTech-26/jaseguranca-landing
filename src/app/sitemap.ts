@@ -1,43 +1,14 @@
-// app/sitemap.ts
-import { MetadataRoute } from 'next'
+import { sitemapFrom } from "@/lib/seo";
+import { site } from "@/lib/seo.config";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: 'https://www.jasegurancars.com.br',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
-    },
-    {
-      url: 'https://www.jasegurancars.com.br/services/cameras',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: 'https://www.jasegurancars.com.br/services/alarmes_e_sensores',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: 'https://www.jasegurancars.com.br/services/cercas_eletronicas',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: 'https://www.jasegurancars.com.br/services/automacao',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: 'https://www.jasegurancars.com.br/services/portoes_eletronicos',
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-  ]
+// URLs mantidas como estão (o Google Ads aponta pra elas)
+export default function sitemap() {
+  return sitemapFrom(site, [
+    { path: "/", priority: 1.0, changeFrequency: "monthly" },
+    { path: "/services/cameras", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/services/alarmes_e_sensores", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/services/cercas_eletronicas", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/services/automacao", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/services/portoes_eletronicos", priority: 0.8, changeFrequency: "monthly" },
+  ]);
 }

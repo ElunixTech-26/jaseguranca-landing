@@ -2,19 +2,16 @@ import Breadcrumbs from "@/components/breadcrumbs/breadcrumbs";
 import styles from "@/app/services/cameras/CameraPage.module.css"
 import Cta from "@/components/cta/cta";
 import Image from "next/image";
-import { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+import { site, OG_CARD } from "@/lib/seo.config";
 import Faq from "@/components/faq/faq";
 
-export const metadata: Metadata = {
-  title: "Portões Eletrônicos em Canoas| J.A Segurança",
+export const metadata = pageMetadata(site, {
+  title: "Portões Eletrônicos em Canoas",
   description: "Instalação profissional de Portões Eletrônicos, com alta velocidade de fechamento em Canoas e região. Proteja seu patrimônio com tecnologia de ponta.",
-  keywords: ["portões eletrônicos em canoas", "portão rápido", "segurança eletrônica canoas", "instalação de portões em canoas", "J.A Segurança", "canoas"],
-  openGraph: {
-    title: "Portões Eletrônicos em Canoas| J.A Segurança",
-    description: "Sistemas de portões com alta velocidade e maior segurança para o ambiente.",
-    images: ["/illustrative/portao-card.png"],
-  },
-};
+  path: "/services/portoes_eletronicos",
+  image: OG_CARD("portao-card.png"),
+});
 
 const passosInstalacao = [
   {

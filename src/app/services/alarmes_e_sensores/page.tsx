@@ -1,19 +1,16 @@
 import Cta from "@/components/cta/cta";
 import styles from "@/app/services/cameras/CameraPage.module.css"
 import Image from "next/image";
-import { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+import { site, OG_CARD } from "@/lib/seo.config";
 import Breadcrumbs from "@/components/breadcrumbs/breadcrumbs";
 
-export const metadata: Metadata = {
-  title: "Sensores de Alarme e Barreira Infravermelha em Canoas | J.A Segurança",
+export const metadata = pageMetadata(site, {
+  title: "Alarme e Sensores de Barreira em Canoas",
   description: "Proteja seu patrimônio com sistemas de alarme inteligentes e sensores de barreira. Monitoramento 24h, tecnologia de ponta e alertas no celular em Canoas.",
-  keywords: ["sistema de alarme em canoas", "sensor de barreira infravermelho", "alarme monitorado canoas", "segurança residencial", "detecção de movimento", "J.A Segurança"],
-  openGraph: {
-    title: "Sensores de Alarme e Barreira Infravermelha em Canoas | J.A Segurança",
-    description: "Detecção imediata de invasões com tecnologia de ponta.",
-    images: ["/illustrative/sensor-e-alarme-card.png"],
-  },
-};
+  path: "/services/alarmes_e_sensores",
+  image: OG_CARD("sensor-e-alarme-card.png"),
+});
 
 const passosInstalacao = [
   {

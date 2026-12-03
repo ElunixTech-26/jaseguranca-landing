@@ -1,7 +1,8 @@
 import Cta from "@/components/cta/cta";
 import styles from "@/app/services/cameras/CameraPage.module.css"
 import Image from "next/image";
-import { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+import { site, OG_CARD } from "@/lib/seo.config";
 import Breadcrumbs from "@/components/breadcrumbs/breadcrumbs";
 import Faq from "@/components/faq/faq";
 import HeroServico from "@/components/hero-servico/hero-servico";
@@ -10,17 +11,12 @@ import { avaliacoesCameras } from "@/data/avaliacoes";
 import { faqCameras } from "@/data/faq";
 
 // Este objeto é o que o Google lê
-export const metadata: Metadata = {
-  title: "Instalação de Câmeras de Segurança em Canoas e Região | J.A Segurança",
+export const metadata = pageMetadata(site, {
+  title: "Câmeras de Segurança em Canoas e Região",
   description: "Instalação de câmeras de segurança e CFTV em Canoas, Esteio, Sapucaia, São Leopoldo e Nova Santa Rita. Acesso pelo celular, sem mensalidade.",
-  keywords: ["câmeras de segurança em canoas", "instalação de câmeras de segurança", "câmeras sem mensalidade", "segurança eletrônica canoas", "instalação cftv canoas", "J.A Segurança"],
-  // OpenGraph faz o link ficar bonito quando compartilhado no WhatsApp/Social
-  openGraph: {
-    title: "Câmeras de Segurança em Canoas | J.A Segurança Eletrônica",
-    description: "Sistemas de alta performance com acesso pelo celular.",
-    images: ["/illustrative/service-camera-card.png"], // Imagem que aparece no compartilhamento
-  },
-};
+  path: "/services/cameras",
+  image: OG_CARD("service-camera-card.png"),
+});
 
 const passosInstalacao = [
   {

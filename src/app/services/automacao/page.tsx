@@ -1,20 +1,17 @@
 import Cta from "@/components/cta/cta";
 import styles from "@/app/services/cameras/CameraPage.module.css"
 import Image from "next/image";
-import { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+import { site, OG_CARD } from "@/lib/seo.config";
 import Breadcrumbs from "@/components/breadcrumbs/breadcrumbs";
 import Faq from "@/components/faq/faq";
 
-export const metadata: Metadata = {
-  title: "Automação Residencial e Empresarial Inteligente | J.A Segurança",
-  description: "Transforme sua casa ou empresa com automação inteligente. Controle iluminação, ar-condicionado, portões e mais via voz ou smartphone. Tecnologia de ponta em Canoas.",
-  keywords: ["automação residencial", "casa inteligente", "automação empresarial", "Alexa", "Google Home", "smart home canoas", "J.A Segurança"],
-  openGraph: {
-    title: "Automação Residencial e Empresarial Inteligente | J.A Segurança",
-    description: "Conforto, economia e tecnologia sob seu comando.",
-    images: ["/illustrative/automacao-card.png"],
-  },
-};
+export const metadata = pageMetadata(site, {
+  title: "Automação Residencial em Canoas",
+  description: "Controle iluminação, ar-condicionado e portões pelo celular ou por voz. Automação inteligente para casas e empresas em Canoas e região.",
+  path: "/services/automacao",
+  image: OG_CARD("automacao-card.png"),
+});
 
 const passosInstalacao = [
   {

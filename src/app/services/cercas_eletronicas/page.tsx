@@ -1,7 +1,8 @@
 import Breadcrumbs from "@/components/breadcrumbs/breadcrumbs";
 import Cta from "@/components/cta/cta";
 import styles from '@/app/services/cameras/CameraPage.module.css'
-import { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+import { site, OG_CARD } from "@/lib/seo.config";
 import Image from "next/image";
 import Faq from "@/components/faq/faq";
 import ManutencaoCerca from "@/components/manutencao-cerca/manutencao-cerca";
@@ -11,16 +12,12 @@ import Avaliacoes from "@/components/avaliacoes/avaliacoes";
 import { avaliacoesCerca } from "@/data/avaliacoes";
 import { faqCerca } from "@/data/faq";
 
-export const metadata: Metadata = {
-  title: "Cerca Elétrica e Concertina: Instalação e Manutenção | J.A Segurança",
+export const metadata = pageMetadata(site, {
+  title: "Cerca Elétrica e Concertina em Canoas",
   description: "Instalação, manutenção e conserto de cerca elétrica e concertina em Canoas e região. Cerca sem choque ou disparando sozinha? Fale com o técnico.",
-  keywords: ["cerca elétrica canoas", "manutenção de cerca elétrica", "conserto de cerca elétrica", "concertina", "proteção perimetral", "segurança residencial em canoas", "J.A Segurança"],
-  openGraph: {
-    title: "Cercas Elétricas e Concertinas | J.A Segurança",
-    description: "Crie uma barreira intransponível no seu patrimônio.",
-    images: ["/illustrative/cercas-card.png"],
-  },
-};
+  path: "/services/cercas_eletronicas",
+  image: OG_CARD("cercas-card.png"),
+});
 
 const fotosTrabalhos = [
   {
